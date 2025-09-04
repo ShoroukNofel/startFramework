@@ -1,0 +1,49 @@
+.about {
+  background-color: #1abc9c;
+
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about .title {
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+}
+
+.about .line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0 40px;
+}
+
+.about .line::before,
+.about .line::after {
+  content: '';
+  height: 2px;
+  background-color: white;
+  flex: 1;
+  margin: 0 10px;
+}
+
+.about .star {
+  font-size: 18px;
+  color: white
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-content p {
+  flex: 1;
+  font-size: 20px;
+  color: white;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto;
+}
